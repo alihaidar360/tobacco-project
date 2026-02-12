@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import tob from "./tob.jpg"
 import image1 from "./image1.jpg"
 import tobaccoPic from "./tobaccoPic.jpg"
