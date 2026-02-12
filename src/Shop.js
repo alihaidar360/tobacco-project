@@ -1,4 +1,5 @@
 import React from 'react';
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import tob from "./tob.jpg"
 import image1 from "./image1.jpg"
 import tobaccoPic from "./tobaccoPic.jpg"
@@ -70,13 +71,10 @@ function Shop() {
     }
   ];
 
-  const addToCart = (product) => {
-    alert(`Added ${product.name} to cart!`);
-  };
 
   return (
     <div style={{ padding: '20px' }}>
-      <h1 className=''>Our Tobacco Products</h1>
+      <h1>Our Tobacco Products</h1>
       <div style={{
         display: 'grid',
         gridTemplateColumns: 'repeat(3, 1fr)',
@@ -93,14 +91,13 @@ function Shop() {
       }}>
         {products.map(p => (
           <div key={p.id} style={{
+            height: '340px',
             border: '1px solid #ddd',
             borderRadius: '8px',
             padding: '15px',
             textAlign: 'center',
             boxShadow: '0 2px 5px rgba(0,0,0,0.1)',
             backgroundColor: '#fff',
-            transition: 'transform 0.2s',
-            ':hover': { transform: 'scale(1.05)' }
           }}>
             <img 
               src={p.image} 
@@ -110,20 +107,20 @@ function Shop() {
             <h3 style={{ margin: '10px 0', fontSize: '18px' }}>{p.name}</h3>
             <p style={{ fontSize: '14px', color: '#666', margin: '5px 0' }}>{p.description}</p>
             <p style={{ fontSize: '16px', fontWeight: 'bold', color: '#333' }}>${p.price}</p>
-            <button 
-              onClick={() => addToCart(p)} 
+              
+            <button className='navbar'>
+              <Link  to="/contact"
               style={{
-                backgroundColor: '#28a745',
-                color: '#fff',
-                border: 'none',
+                backgroundColor: '#cbb9d696',
+                color: '#29ba8c',
                 padding: '10px 15px',
-                borderRadius: '4px',
                 cursor: 'pointer',
-                marginTop: '10px'
+            
               }}
             >
-              Add to Cart
-            </button>
+            For buying contact us
+             </Link></button> 
+          
           </div>
         ))}
       </div>

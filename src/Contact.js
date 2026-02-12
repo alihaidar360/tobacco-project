@@ -9,9 +9,12 @@ export default function Contact() {
           communication.
         </p>
       </div>
+      <form>
+
+      </form>
 
       <div className="section">
-        <p>Email: info@altobacco.com</p>
+        <p>Email: origin.tobacco@gmail.com</p>
         <p>WhatsApp: +92 3099091193</p>
         <p>Office Hours: Mon – Fri | 10:00 – 18:00</p>
       </div>

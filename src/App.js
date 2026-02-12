@@ -5,19 +5,18 @@ import Shop from "./Shop";
 import Contact from "./Contact";
 import Blog from "./Blog";
 import "./App.css";
-import "./signin";
 function App() {
   
   return (
     <BrowserRouter>
 
       {/* TOP BAR */}
-      <div className="top">
+      {/* <div className="top">
         <h1 className="brand">ALtobacco</h1>
-      </div>   
+      </div>    */}
       <nav className="navbar">
       {/* NAVBAR */}
-        <h2 className="logo">AH</h2>
+        <h2 className="logo">ALtobacco</h2>
         <Link className = "nav-links" to="/">Home</Link>
         <Link className = "nav-links" to="/about">About Us</Link>
         <Link className = "nav-links" to="/shop">Shop</Link>
@@ -33,70 +32,54 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/blog" element={<Blog />} />
       </Routes>
-    <footer className="footer bg-dark text-light py-5">
-      <div className="container">
-        <table className="footer-table">
-          <tbody>
-            <tr>
-              {/* Column 1: Company Info */}
-              <td className="footer-col">
-                <h5 className="footer-brand">ALtobacco</h5>
-                <p>Your trusted source for premium tobacco products. Sourced from the finest leaves for an authentic experience.</p>
-                <p className="age-disclaimer text-warning">Must be 21+ to purchase. Tobacco use is harmful to health.</p>
-              </td>
+      <footer className="footer">
+      
 
-              {/* Column 2: Combined Links */}
-              <td className="footer-col">
-                <h5>Links & Support</h5>
-                <div className="link-group">
-                  <h6>Quick Links</h6>
-                  <ul className="list-unstyled">
-                    <li><a href="/about" className="text-light">About Us</a></li>
-                    <li><a href="/shop" className="text-light">Shop</a></li>
-                    <li><a href="/blog" className="text-light">Blog</a></li>
-                    <li><a href="/contact" className="text-light">Contact</a></li>
-                  </ul>
-                </div>
-                <div className="link-group">
-                  <h6>Customer Service</h6>
-                  <ul className="list-unstyled">
-                    <li><a href="/shipping" className="text-light">Shipping Info</a></li>
-                    <li><a href="/returns" className="text-light">Returns & Exchanges</a></li>
-                    <li><a href="/privacy" className="text-light">Privacy Policy</a></li>
-                    <li><a href="/terms" className="text-light">Terms of Service</a></li>
-                  </ul>
-                </div>
-              </td>
-
-              {/* Column 3: Newsletter & Social */}
-              <td className="footer-col">
-                <h5>Stay Connected</h5>
-                <p>Subscribe to our newsletter for updates and exclusive offers.</p>
-                <form className="d-flex mb-3">
-                  <input type="email" className="form-control me-2" placeholder="Your email" />
-                  <button className="btn btn-primary" type="submit">Subscribe</button>
-                </form>
-                <div className="social-icons">
-                  <a href="https://www.facebook.com/" className="text-light me-3"><i className="fab fa-facebook-f"></i></a>
-                  <a href="https://twitter.com/altobacco" className="text-light me-3"><i className="fab fa-twitter"></i></a>
-                  <a href="https://instagram.com/altobacco" className="text-light me-3"><i className="fab fa-instagram"></i></a>
-                  <a href="https://linkedin.com/company/altobacco" className="text-light"><i className="fab fa-linkedin-in"></i></a>
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        {/* Bottom Bar */}
-        <hr className="my-4" />
-        <div className="row align-items-center">
-          <div className="col-md-6">
-            <p className="mb-0">&copy; 2023 ALtobacco. All rights reserved.</p>
-          </div>
-          <div className="col-md-6 text-md-end">
-            <p className="mb-0">Contact: origin.tobacco@gmail.com | Phone: +92 309-9091193</p>
-          </div>
+      <div className="footer-columns">
+        <div className="column">
+          <h3>ALtobacco</h3>
+          <p>Lahore, Pakistan</p>
+          <p>Call us: +92 309 9091193</p>
+          <p>Email: origin.tobacco@gmail.com</p>
         </div>
+
+       
+        <div className="column">
+          <h3>ALtobacco Service</h3>
+          <ul>
+           <Link className="footer-links" to="/">Home</Link>
+           <Link className="footer-links" to="/about">About Us</Link>
+           <Link className="footer-links" to="/shop">Shop</Link>
+           <Link className="footer-links" to="/contact">Contact Us</Link>
+           <Link className="footer-links" to="/blog">Blog</Link>
+          </ul>
+        </div>
+
+        <div className="column">
+          <h3>Customer Care</h3>
+          <ul>
+            <li>Secure Delivery</li>
+            <li>East Return</li>
+            <li>Clear Terms</li>
+            <li>Data Protected</li>
+            <li>Customer Support</li>
+          </ul>
+        </div>
+
+        <div className="column">
+          <h3>Follow Us</h3>
+          <ul className="social">
+           <Link className="footer-links" to="https://www.linkedin.com/in/ali-haidar-423b8a39b?utm_source=share&utm_campaign">LinkedIn</Link>
+           <Link className="footer-links" to="https://www.facebook.com/share/1HZYJB3LNa/">Facebook</Link>
+           <Link className="footer-links" to="https://www.instagram.com/ali_haidar360?igsh=c2ZhaThnaTBpbG13">Instagram</Link>
+          
+          </ul>
+        </div>
+      </div>
+
+      <div className="footer-bottom">
+        <p>©2026 ALtobacco | All right reserved</p>
+        
       </div>
     </footer>
     </BrowserRouter>

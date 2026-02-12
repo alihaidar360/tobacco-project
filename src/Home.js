@@ -96,31 +96,31 @@ export default function Home() {
 
       {/* PRODUCTS */}
  <div style={{ padding: '20px' }}>
-       <h1 className=''>Our Tobacco Products</h1>
+       <h1>Our Tobacco Products</h1>
        <div style={{
-         display: 'grid',
-         gridTemplateColumns: 'repeat(3, 1fr)',
-         gridTemplateRows: 'repeat(3, auto)',
-         gap: '20px',
-         maxWidth: '1200px',
-         margin: '0 auto',
+          display : "grid",
+          gridTemplateRows: 'repeat(3, auto)',
+          gridTemplateColumns: 'repeat(3, auto)',
+          gap: '20px',
+          // maxWidth: '1200px',
+          margin: '0 auto',  
          '@media (max-width: 768px)': {
-           gridTemplateColumns: 'repeat(2, 1fr)',
-         },
+          gridTemplateColumns: 'repeat(2, 1fr)',
+          }, 
          '@media (max-width: 480px)': {
-           gridTemplateColumns: '1fr',
-         }
+          gridTemplateColumns: '1fr',
+          } 
        }}>
          {products.map(p => (
            <div key={p.id} style={{
-             border: '1px solid #ddd',
+            height:'300px',
+             border: '1px solid #e3c3c3',
              borderRadius: '8px',
              padding: '15px',
-             textAlign: 'center',
+             justifyContent: 'center',
              boxShadow: '0 2px 5px rgba(0,0,0,0.1)',
              backgroundColor: '#fff',
-             transition: 'transform 0.2s',
-             ':hover': { transform: 'scale(1.05)' }
+             
            }}>
              <img 
                src={p.image} 
