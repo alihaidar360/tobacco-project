@@ -97,7 +97,8 @@ function Shop() {
             padding: '15px',
             textAlign: 'center',
             boxShadow: '0 2px 5px rgba(0,0,0,0.1)',
-            backgroundColor: '#fff',
+            backgroundColor:'blur(5px)',
+            // backgroundColor: '#fff',
           }}>
             <img 
               src={p.image} 
@@ -111,8 +112,9 @@ function Shop() {
             <button className='navbar'>
               <Link  to="/contact"
               style={{
-                backgroundColor: '#cbb9d696',
-                color: '#29ba8c',
+                // backgroundColor: '#cbb9d696',
+                fontSize: '18px',
+                color: 'White',
                 padding: '10px 15px',
                 cursor: 'pointer',
             
